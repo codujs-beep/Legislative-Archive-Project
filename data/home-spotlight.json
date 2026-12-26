@@ -1,22 +1,11 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "items": [
-    {
-      "billNo": "2224418",
-      "title": "가사소송법 일부개정법률안",
-      "category": "국민 생활 직결 분야",
-      "summary": "가사소송 절차를 규정해요",
-      "date": "2026-12-24",
-      "committee": "",
-      "proposer": "송옥주의원 등 14인",
-      "procResult": "",
-      "sourceUrl": ""
-    },
     {
       "billNo": "2224411",
       "title": "장기등 이식에 관한 법률 일부개정법률안",
       "category": "국민 생활 직결 분야",
-      "summary": "장기 이식 관련 절차 지원해요",
+      "summary": "장기 이식을 지원 받을 수 있어요",
       "date": "2026-12-24",
       "committee": "",
       "proposer": "김태호의원 등 10인",
@@ -24,32 +13,10 @@
       "sourceUrl": ""
     },
     {
-      "billNo": "2224408",
-      "title": "공인중개사법 일부개정법률안",
-      "category": "국민 생활 직결 분야",
-      "summary": "공인중개사 관련 규정을 보완해요",
-      "date": "2026-12-24",
-      "committee": "",
-      "proposer": "김종양의원 등 10인",
-      "procResult": "",
-      "sourceUrl": ""
-    },
-    {
-      "billNo": "2224397",
-      "title": "풍수해ㆍ지진재해보험법 일부개정법률안",
-      "category": "국민 생활 직결 분야",
-      "summary": "재해보험 관련 내용을 포함해요",
-      "date": "2026-12-24",
-      "committee": "",
-      "proposer": "김성범의원 등 11인",
-      "procResult": "",
-      "sourceUrl": ""
-    },
-    {
       "billNo": "2224392",
       "title": "응급의료에 관한 법률 일부개정법률안",
       "category": "국민 생활 직결 분야",
-      "summary": "응급 의료 서비스 기준을 강화해요",
+      "summary": "응급 의료 서비스를 받을 수 있어요",
       "date": "2026-12-24",
       "committee": "",
       "proposer": "한지아의원 등 11인",
@@ -57,21 +24,10 @@
       "sourceUrl": ""
     },
     {
-      "billNo": "2224386",
-      "title": "생활화학제품 및 살생물제의 안전관리에 관한 법률 일부개정법률안",
-      "category": "국민 생활 직결 분야",
-      "summary": "생활 화학 제품 안전확인을 강화해요",
-      "date": "2026-12-24",
-      "committee": "",
-      "proposer": "김위상의원 등 10인",
-      "procResult": "",
-      "sourceUrl": ""
-    },
-    {
       "billNo": "2224375",
       "title": "학교안전사고 예방 및 보상에 관한 법률 일부개정법률안",
       "category": "국민 생활 직결 분야",
-      "summary": "학교 안전사고 예방 지침을 마련해요",
+      "summary": "학교 안전사고 보상을 받을 수 있어요",
       "date": "2026-12-24",
       "committee": "",
       "proposer": "김선교의원 등 10인",
@@ -82,7 +38,7 @@
       "billNo": "2224364",
       "title": "주택임대차보호법 일부개정법률안",
       "category": "국민 생활 직결 분야",
-      "summary": "주택 임대차 보호를 강화해요",
+      "summary": "주택 임대차 보호를 받을 수 있어요",
       "date": "2026-12-24",
       "committee": "",
       "proposer": "김종양의원 등 10인",
@@ -93,21 +49,10 @@
       "billNo": "2224319",
       "title": "필수의료 강화 지원 및 지역 간 의료격차 해소를 위한 특별법 일부개정법률안",
       "category": "국민 생활 직결 분야",
-      "summary": "의료 접근성 향상에 기여해요",
+      "summary": "필수 의료를 지원 받을 수 있어요",
       "date": "2026-12-23",
       "committee": "보건복지위원회",
       "proposer": "허영의원 등 10인",
-      "procResult": "",
-      "sourceUrl": ""
-    },
-    {
-      "billNo": "2224316",
-      "title": "학교 밖 청소년 지원에 관한 법률 일부개정법률안",
-      "category": "국민 생활 직결 분야",
-      "summary": "학교 밖 청소년 지원 내용을 포함해요",
-      "date": "2026-12-23",
-      "committee": "성평등가족위원회",
-      "proposer": "김도읍의원 등 11인",
       "procResult": "",
       "sourceUrl": ""
     }
